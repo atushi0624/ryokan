@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>函館 海峡荘 | 創業明治二十三年の老舗旅館</title>
+  <meta name="description" content="函館山と津軽海峡を望む老舗旅館、海峡荘。北海道が誇る海の幸と源泉かけ流しの湯で、特別なひとときをお届けします。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <header class="site-nav" id="site-nav">
+    <div class="nav__logo">
+      <span class="nav__logo-kanji">海峡荘</span>
+      <span class="nav__logo-roman">KAIKYOSO · HAKODATE</span>
+    </div>
+    <nav class="nav__links" aria-label="メインナビゲーション">
+      <a href="#about">旅館について</a>
+      <a href="#rooms">お部屋</a>
+      <a href="#cuisine">お料理</a>
+      <a href="#onsen">温泉</a>
+      <a href="#access">アクセス</a>
+      <a href="#reservation" class="nav__cta">ご予約</a>
+    </nav>
+    <button class="nav__hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- モバイルメニュー -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <a href="#about">旅館について</a>
+      <a href="#rooms">お部屋</a>
+      <a href="#cuisine">お料理</a>
+      <a href="#onsen">温泉</a>
+      <a href="#access">アクセス</a>
+      <a href="#reservation" class="mobile-menu__cta">ご予約</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ヒーローセクション -->
+    <section class="hero" id="hero" aria-label="ヒーロー">
+      <div class="hero__bg" id="hero-bg"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <p class="hero__label">北海道函館 · 創業明治二十三年</p>
+        <h1 class="hero__inn-name">海峡荘</h1>
+        <p class="hero__inn-name-ruby">かいきょうそう</p>
+        <p class="hero__tagline">函館山と津軽海峡を望む、<br>極上の静寂</p>
+        <div class="hero__divider"></div>
+        <a href="#reservation" class="btn btn--hero">ご予約・お問合せ</a>
+      </div>
+      <div class="hero__scroll-cue" aria-hidden="true">
+        <span>SCROLL</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- 旅館について -->
+    <section class="section about" id="about">
+      <div class="section__inner about__inner">
+        <div class="about__text fade-in">
+          <p class="section__label">ABOUT</p>
+          <h2 class="section__title">旅館について</h2>
+          <div class="section__divider"></div>
+          <p class="about__body">
+            明治二十三年の創業以来、函館山の麓に佇む海峡荘は、津軽海峡を望む絶景と、北海道が誇る豊かな食材を礎に、お客様をお迎えしてまいりました。
+          </p>
+          <p class="about__body">
+            伝統的な数寄屋造りの意匠と現代の快適さを調和させた十二の客室からは、函館山の稜線と海峡の碧さが季節ごとに異なる表情を見せます。
+          </p>
+          <p class="about__body">
+            ただ一度の旅の記憶を刻んでいただければ、これに勝る喜びはございません。どうぞゆるりとご滞在ください。
+          </p>
+        </div>
+        <div class="about__image-wrap fade-in fade-in--delay">
+          <div class="about__image-frame"></div>
+          <img
+            src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=900&q=85"
+            alt="露天風呂から望む函館の景色"
+            loading="lazy"
+            class="about__image"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- お部屋 -->
+    <section class="section rooms" id="rooms">
+      <div class="section__header fade-in">
+        <p class="section__label">ROOMS</p>
+        <h2 class="section__title">お部屋</h2>
+        <div class="section__divider"></div>
+        <p class="section__subtitle">全十二室。海を望む客室と、山側の静謐な和室をご用意しております。</p>
+      </div>
+      <div class="rooms__grid">
+
+        <article class="room-card fade-in">
+          <div class="room-card__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=85"
+              alt="海峡側特別室"
+              loading="lazy"
+            >
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">海峡側特別室</h3>
+            <p class="room-card__size">60㎡ · 定員 2〜3名</p>
+            <p class="room-card__desc">津軽海峡を一望するパノラマビュー。源泉かけ流し半露天風呂付き。夜は函館の夜景と漁火が幻想的に広がります。</p>
+            <p class="room-card__price">¥85,000〜 / 名（2食付）</p>
+          </div>
+        </article>
+
+        <article class="room-card fade-in fade-in--delay">
+          <div class="room-card__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=800&q=85"
+              alt="函館山側和室"
+              loading="lazy"
+            >
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">函館山側和室</h3>
+            <p class="room-card__size">45㎡ · 定員 2名</p>
+            <p class="room-card__desc">函館山を正面に望む静謐な和室。障子越しに差し込む朝の光が、畳の香りとともに旅情を高めます。</p>
+            <p class="room-card__price">¥55,000〜 / 名（2食付）</p>
+          </div>
+        </article>
+
+        <article class="room-card fade-in fade-in--delay-2">
+          <div class="room-card__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=85"
+              alt="離れ・海峡スイート"
+              loading="lazy"
+            >
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">離れ・海峡スイート</h3>
+            <p class="room-card__size">90㎡ · 定員 2名</p>
+            <p class="room-card__desc">専用露天風呂と坪庭を備えた離れ。函館山と津軽海峡を独り占めできる、最上級のプライベート空間です。</p>
+            <p class="room-card__price">¥120,000〜 / 名（2食付）</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- お料理 -->
+    <section class="section cuisine" id="cuisine">
+      <div class="section__header fade-in">
+        <p class="section__label">CUISINE</p>
+        <h2 class="section__title">お料理</h2>
+        <div class="section__divider"></div>
+        <p class="section__subtitle">函館の海の恵みを、料理長が丹精込めた会席料理にてご提供いたします。</p>
+      </div>
+      <div class="cuisine__intro fade-in">
+        <p>函館はイカの水揚げ日本一を誇る港町。透き通るような活イカ造り、北海道産の毛ガニ、礼文島のウニ、そして地物の旬魚のお刺身盛り合わせを、毎朝仕入れた素材でお届けします。料理長が選び抜いた食材と、四季折々の北海道の風味をお楽しみください。</p>
+      </div>
+
+      <div class="cuisine__grid">
+
+        <div class="cuisine__featured fade-in">
+          <img
+            src="https://images.unsplash.com/photo-1617196034183-421b4040ed20?auto=format&fit=crop&w=900&q=85"
+            alt="お刺身盛り合わせ"
+            loading="lazy"
+          >
+          <div class="cuisine__caption">
+            <h3>お刺身盛り合わせ</h3>
+            <p>その日の水揚げより吟味した旬の鮮魚を</p>
+          </div>
+        </div>
+
+        <div class="cuisine__featured fade-in fade-in--delay">
+          <img
+            src="https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?auto=format&fit=crop&w=900&q=85"
+            alt="礼文島産うに"
+            loading="lazy"
+          >
+          <div class="cuisine__caption">
+            <h3>礼文島産うに</h3>
+            <p>濃厚な甘みと磯の香り</p>
+          </div>
+        </div>
+
+        <div class="cuisine__item fade-in">
+          <img
+            src="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=700&q=85"
+            alt="函館名物 活イカ造り"
+            loading="lazy"
+          >
+          <div class="cuisine__caption">
+            <h3>函館名物 活イカ造り</h3>
+          </div>
+        </div>
+
+        <div class="cuisine__item fade-in fade-in--delay">
+          <img
+            src="https://images.unsplash.com/photo-1605210055810-6c5f3b7d4d4b?auto=format&fit=crop&w=700&q=85"
+            alt="北海道産毛ガニ"
+            loading="lazy"
+          >
+          <div class="cuisine__caption">
+            <h3>北海道産毛ガニ</h3>
+          </div>
+        </div>
+
+        <div class="cuisine__item fade-in fade-in--delay">
+          <img
+            src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?auto=format&fit=crop&w=700&q=85"
+            alt="本マグロ大トロ"
+            loading="lazy"
+          >
+          <div class="cuisine__caption">
+            <h3>本マグロ大トロ</h3>
+          </div>
+        </div>
+
+        <div class="cuisine__item fade-in fade-in--delay-2">
+          <img
+            src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?auto=format&fit=crop&w=700&q=85"
+            alt="季節の一品料理"
+            loading="lazy"
+          >
+          <div class="cuisine__caption">
+            <h3>季節の一品料理</h3>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 温泉 -->
+    <section class="section onsen" id="onsen" aria-label="温泉">
+      <div class="onsen__bg" id="onsen-bg"></div>
+      <div class="onsen__overlay"></div>
+      <div class="onsen__content fade-in">
+        <p class="section__label">ONSEN</p>
+        <h2 class="section__title">温泉</h2>
+        <div class="section__divider"></div>
+        <p class="onsen__desc">函館山麓より湧き出る源泉かけ流しの湯。露天風呂では、四季折々の函館の空と、遠く津軽海峡を望みながら、旅の疲れをゆっくりとお癒しください。</p>
+        <ul class="onsen__features">
+          <li>大浴場（男女別）</li>
+          <li>露天風呂（男女別）</li>
+          <li>貸切露天風呂（1室・要予約）</li>
+          <li>源泉かけ流し・加水なし</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- アクセス -->
+    <section class="section access" id="access">
+      <div class="section__inner">
+        <div class="section__header fade-in">
+          <p class="section__label">ACCESS</p>
+          <h2 class="section__title">アクセス</h2>
+          <div class="section__divider"></div>
+        </div>
+        <div class="access__grid fade-in">
+          <div class="access__info">
+            <address class="access__address">
+              <p class="access__name">函館 海峡荘</p>
+              <p>〒040-0000 北海道函館市元町 3-8</p>
+              <p><a href="tel:013823XXXX">TEL: 0138-23-XXXX</a></p>
+            </address>
+            <dl class="access__transport">
+              <dt>函館空港より</dt>
+              <dd>お車にて約25分（無料送迎あり・要予約）</dd>
+              <dt>JR函館駅より</dt>
+              <dd>お車にて約15分 / タクシー約15分</dd>
+              <dt>青函フェリーターミナルより</dt>
+              <dd>お車にて約5分</dd>
+            </dl>
+            <p class="access__shuttle">※ 函館空港・JR函館駅からの無料送迎サービスをご利用いただけます。ご予約の際にお申し付けください。</p>
+          </div>
+          <div class="access__map">
+            <div class="access__map-frame">
+              <div class="access__map-inner">
+                <p class="access__map-icon">✦</p>
+                <p class="access__map-label">函館 海峡荘</p>
+                <p class="access__map-sub">北海道函館市元町 3-8</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ご予約 -->
+    <section class="section reservation" id="reservation">
+      <div class="section__inner">
+        <div class="section__header fade-in">
+          <p class="section__label">RESERVATION</p>
+          <h2 class="section__title">ご予約</h2>
+          <div class="section__divider"></div>
+          <p class="section__subtitle">ご予約・お問合せは、お電話またはメールフォームにて承っております。</p>
+        </div>
+        <div class="reservation__options fade-in">
+
+          <div class="reservation__phone">
+            <p class="reservation__phone-label">お電話でのご予約</p>
+            <a href="tel:013823XXXX" class="reservation__tel">0138-23-XXXX</a>
+            <p class="reservation__hours">受付時間 9:00〜20:00（年中無休）</p>
+          </div>
+
+          <div class="reservation__or">
+            <span>OR</span>
+          </div>
+
+          <form class="reservation__form" id="reservation-form" novalidate>
+            <div class="form__group">
+              <label for="name">お名前 <span class="required">必須</span></label>
+              <input type="text" id="name" name="name" placeholder="山田 太郎" required autocomplete="name">
+            </div>
+            <div class="form__group">
+              <label for="email">メールアドレス <span class="required">必須</span></label>
+              <input type="email" id="email" name="email" placeholder="example@email.com" required autocomplete="email">
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="checkin">チェックイン</label>
+                <input type="date" id="checkin" name="checkin">
+              </div>
+              <div class="form__group">
+                <label for="checkout">チェックアウト</label>
+                <input type="date" id="checkout" name="checkout">
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="guests">人数</label>
+              <select id="guests" name="guests">
+                <option value="1">1名</option>
+                <option value="2" selected>2名</option>
+                <option value="3">3名</option>
+                <option value="4">4名以上</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="message">ご要望・ご質問</label>
+              <textarea id="message" name="message" rows="4" placeholder="アレルギー・記念日のご要望など、お気軽にご記入ください"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">送信する</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__name">函館 海峡荘</p>
+        <p class="footer__roman">HAKODATE KAIKYOSO</p>
+        <p class="footer__est">創業 明治二十三年（1890年）</p>
+      </div>
+      <nav class="footer__nav" aria-label="フッターナビゲーション">
+        <a href="#about">旅館について</a>
+        <a href="#rooms">お部屋</a>
+        <a href="#cuisine">お料理</a>
+        <a href="#onsen">温泉</a>
+        <a href="#access">アクセス</a>
+        <a href="#reservation">ご予約</a>
+      </nav>
+      <div class="footer__contact">
+        <p>〒040-0000 北海道函館市元町 3-8</p>
+        <p><a href="tel:013823XXXX">TEL: 0138-23-XXXX</a></p>
+        <p><a href="mailto:info@kaikyoso-hakodate.jp">info@kaikyoso-hakodate.jp</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 函館 海峡荘. All rights reserved.</p>
+      <p class="footer__policy">
+        <a href="#">プライバシーポリシー</a>
+        <span>|</span>
+        <a href="#">特定商取引法に基づく表記</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
